@@ -9,3 +9,5 @@ Completed User Stories:
 1. The app has two views. One view where you can specify the amount and service level and you can see the tip calculated.
 2. The app has a settings page where you can specify percentages for various service levels, these settings are persistent
 and effective across views. The percentages specified are validated to be valid (in the range 0-99)
+
+![](http://s12.postimg.org/qdzzqtoql/tipcalculator.gif)
